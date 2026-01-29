@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AddEditForm</class>
+ <widget class="QDialog" name="AddEditForm">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>400</width><height>300</height></rect></property>
+  <layout class="QFormLayout" name="formLayout">
+    <item row="0" column="0"><widget class="QLabel"><property name="text"><string>Сорт:</string></property></widget></item>
+    <item row="0" column="1"><widget class="QLineEdit" name="nameEdit"/></item>
+    <item row="1" column="0"><widget class="QLabel"><property name="text"><string>Обжарка:</string></property></widget></item>
+    <item row="1" column="1"><widget class="QLineEdit" name="roastEdit"/></item>
+    <item row="2" column="0"><widget class="QLabel"><property name="text"><string>Тип:</string></property></widget></item>
+    <item row="2" column="1"><widget class="QLineEdit" name="typeEdit"/></item>
+    <item row="3" column="0"><widget class="QLabel"><property name="text"><string>Вкус:</string></property></widget></item>
+    <item row="3" column="1"><widget class="QLineEdit" name="tasteEdit"/></item>
+    <item row="4" column="0"><widget class="QLabel"><property name="text"><string>Цена:</string></property></widget></item>
+    <item row="4" column="1"><widget class="QSpinBox" name="priceSpinBox"><property name="maximum"><number>99999</number></property></widget></item>
+    <item row="5" column="0"><widget class="QLabel"><property name="text"><string>Вес:</string></property></widget></item>
+    <item row="5" column="1"><widget class="QSpinBox" name="volumeSpinBox"><property name="maximum"><number>99999</number></property></widget></item>
+    <item row="6" column="0"><widget class="QPushButton" name="saveButton"><property name="text"><string>ОК</string></property></widget></item>
+    <item row="6" column="1"><widget class="QPushButton" name="cancelButton"><property name="text"><string>Отмена</string></property></widget></item>
+  </layout>
+ </widget>
+</ui>
